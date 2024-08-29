@@ -1,11 +1,11 @@
 Is how CMake structures and builds your project confusing to you? Don't worry, it is for me too! I learn best when I can see things, so let's generate a graph of our project structure using Graphviz! This will create an image (.png) of our project. If you have no clue what CMake is or what it's doing in the first place, I'd highly recommend you read this webpage as a primer _[Target-based build systems with CMake](https://enccs.github.io/cmake-workshop/targets/)_. 
 
 ### Step 1: Download Graphviz
-Bash
+Bash:
 ```
 sudo apt install graphviz
 ```
-Powershell (you need to run with **admin privileges** and have **Chocolatey** installed)
+Powershell (you need to run with **admin privileges** and have **Chocolatey** installed):
 ```
 choco install graphviz
 ```
@@ -35,6 +35,23 @@ It will appear in your `build` directory. Yay!
 If your project is massive (like a zephyr project _cough_, _cough_) you can replace the `dep.dot` file in the command with any of the other `.dot` files you've generated to model smaller parts of your project build! 
 
 Make sure to change `<whatever_name_you_want>` to something different each time so you don't overwrite the images you are making with the new ones.
+
+If you want to generate `.png` files of all the `.dot` files in the `build` directory, run this in bash:
+```
+ for f in dep.dot*; do
+    if [ -f "$f" ]; then
+        output_file="${f}.png"
+        dot -Tpng "$f" -o "$output_file"
+    fi
+done
+```
+Or this in Powershell:
+```
+Get-ChildItem dep.dot* | ForEach-Object {
+    $outputFile = "$($_.FullName).png"
+    dot -Tpng $_.FullName -o $outputFile
+}
+```
 
 ### Errors I ran into during this project:
 ```
