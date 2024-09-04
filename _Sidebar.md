@@ -4,9 +4,9 @@
 ---
 **Memory Management**
 
-> [Stack vs Heap - ChatGPT](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Stack-vs-Heap-%E2%80%90-ChatGPT)
+> [Stack vs Heap](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Stack-vs-Heap)
 
-> [Kernel Events - ChatGPT](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Kernel-Events)
+> [Kernel Events](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Kernel-Events)
 ---
 ### Embedded Coding (C, C++, ASM and more!)
 ---
