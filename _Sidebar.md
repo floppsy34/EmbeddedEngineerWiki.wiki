@@ -18,7 +18,7 @@
 
 *C Preprocessor Macros*
 
-> [COND_CODE_0 and STRUCT_SECTION_ITERABLE](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/COND_CODE_0-and-STRUCT_SECTION_ITERABLE)
+> [COND_CODE_0](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/COND_CODE_0)
 ---
 ### Project Build Systems and Management
 ---
