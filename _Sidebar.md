@@ -7,6 +7,8 @@
 > [Stack vs Heap](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Stack-vs-Heap)
 
 > [Kernel Events](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Kernel-Events)
+
+> [Memory Sections](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Memory-Sections)
 ---
 ### Embedded Coding (C, C++, ASM and more!)
 ---
