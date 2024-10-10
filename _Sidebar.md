@@ -33,4 +33,5 @@
 **Zephyr Extras**
 
 > [Helpful Zephyr Macro Files](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Helpful-Zephyr-Macro-Files)
+> [Emulate the Zephyr Build system](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Emulate-the-Zephyr-Project-Build-System)
 
