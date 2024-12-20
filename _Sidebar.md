@@ -4,6 +4,8 @@
 
 **Memory Management**
 
+> [C Glossary](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/The-C-Glossary)
+
 > [Stack vs Heap](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Stack-vs-Heap)
 
 > [Kernel Events](https://github.com/floppsy34/EmbeddedEngineerWiki/wiki/Kernel-Events)
